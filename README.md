@@ -56,7 +56,7 @@ I’m a PhD candidate in machine learning at **Uppsala University**, with a back
 
 <div align="center">
   <a href="https://github.com/DrtSinX98#js-contribution-activity">
-    <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=DrtSinX98&amp;bg_color=15182c&amp;color=c8b5ff&amp;line=a4f2d4&amp;point=f7f6ff&amp;hide_border=true&amp;hide_title=true&amp;area=true&amp;area_color=4a4276" alt="Contribution activity graph for DrtSinX98" />
+    <img width="100%" src="./assets/profile/github-activity.svg" alt="Six-month GitHub contribution calendar for DrtSinX98" />
   </a>
 </div>
 

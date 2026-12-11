@@ -1,0 +1,29 @@
+name: Profile metrics
+
+on:
+  schedule:
+    - cron: '27 4 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-metrics
+
+jobs:
+  activity:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Render contribution calendar
+        uses: lowlighter/metrics@65836723097537a54cd8eb90f61839426b4266b6 # v3.34
+        with:
+          token: ${{ secrets.METRICS_TOKEN }}
+          user: DrtSinX98
+          filename: assets/profile/github-activity.svg
+          output_action: commit
+          base: ""
+          plugin_isocalendar: 'yes'
+          plugin_isocalendar_duration: half-year
+          config_display: large
+          config_timezone: Europe/Stockholm

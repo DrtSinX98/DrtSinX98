@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="112" viewBox="0 0 1120 112" role="img" aria-labelledby="title description">
+  <title id="title">GitHub contribution calendar</title>
+  <desc id="description">The contribution calendar appears after the first successful Profile metrics workflow run.</desc>
+  <rect x="1" y="1" width="1118" height="110" rx="14" fill="#15182c" stroke="#42445d"/>
+  <g fill="#a4f2d4">
+    <rect x="34" y="29" width="14" height="14" rx="3" opacity=".3"/>
+    <rect x="53" y="29" width="14" height="14" rx="3" opacity=".65"/>
+    <rect x="72" y="29" width="14" height="14" rx="3"/>
+    <rect x="34" y="48" width="14" height="14" rx="3" opacity=".65"/>
+    <rect x="53" y="48" width="14" height="14" rx="3" opacity=".3"/>
+    <rect x="72" y="48" width="14" height="14" rx="3" opacity=".65"/>
+    <rect x="34" y="67" width="14" height="14" rx="3" opacity=".3"/>
+    <rect x="53" y="67" width="14" height="14" rx="3"/>
+    <rect x="72" y="67" width="14" height="14" rx="3" opacity=".3"/>
+  </g>
+  <g font-family="system-ui, sans-serif">
+    <text x="109" y="50" fill="#c8b5ff" font-size="27" font-weight="650">GitHub contribution calendar</text>
+    <text x="109" y="78" fill="#c4c6df" font-size="21">Appears after the first successful Profile metrics run.</text>
+  </g>
+</svg>
