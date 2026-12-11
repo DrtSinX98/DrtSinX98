@@ -27,3 +27,75 @@ jobs:
           plugin_isocalendar_duration: half-year
           config_display: large
           config_timezone: Europe/Stockholm
+          config_padding: '0, 4'
+          extras_css: |
+            .items-wrapper {
+              box-sizing: border-box;
+              padding: 22px 26px;
+              border: 1px solid #42445d;
+              border-radius: 15px;
+              background: linear-gradient(110deg, #15182c 45%, #20353e);
+              color: #e0e1f4;
+            }
+
+            .items-wrapper > section {
+              display: grid;
+              grid-template-columns: minmax(0, 7fr) minmax(0, 4fr);
+              align-items: center;
+              column-gap: 22px;
+              row-gap: 14px;
+            }
+
+            .items-wrapper > section > h2 {
+              grid-column: 1 / -1;
+              margin: 0;
+              color: #a4f2d4;
+              font-size: 24px;
+              font-weight: 650;
+            }
+
+            .items-wrapper > section > .row {
+              grid-area: 2 / 2;
+              display: block;
+              padding: 12px 14px;
+              border: 1px solid #42445d;
+              border-radius: 10px;
+              background: #171b30;
+              font-size: 17px;
+              line-height: 1.45;
+            }
+
+            .row > section:first-child:empty { display: none; }
+            .row h3 { color: #c8b5ff; font-size: 17px; font-weight: 650; }
+            .field svg { fill: currentColor; }
+            .row .field { white-space: normal; }
+
+            .items-wrapper > section > svg {
+              grid-area: 2 / 1;
+              display: block;
+              width: 100%;
+              height: auto;
+              max-height: 260px;
+              margin: 0 !important;
+            }
+
+            .items-wrapper > section > svg path[fill="#ebedf0"] { fill: #303650; }
+            .items-wrapper > section > svg path[fill="#9be9a8"] { fill: #467675; }
+            .items-wrapper > section > svg path[fill="#40c463"] { fill: #62af9e; }
+            .items-wrapper > section > svg path[fill="#30a14e"] { fill: #87d9bf; }
+            .items-wrapper > section > svg path[fill="#216e39"] { fill: #a4f2d4; }
+          extras_js: |
+            // Crop the empty space built into the original isometric viewport.
+            const chart = document.querySelector(".items-wrapper > section > svg");
+            if (chart) {
+              const { x, y, width, height } = chart.getBBox();
+              if (width > 0 && height > 0) {
+                const padding = 3;
+                const viewBox = [
+                  x - padding, y - padding,
+                  width + 2 * padding, height + 2 * padding,
+                ];
+                chart.setAttribute("viewBox", viewBox.join(" "));
+                chart.style.aspectRatio = `${viewBox[2]} / ${viewBox[3]}`;
+              }
+            }
